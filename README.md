@@ -1,0 +1,1 @@
+# Potencia-de-un-n-mero
